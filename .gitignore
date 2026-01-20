@@ -1,0 +1,41 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# API Keys (PENTING: Jangan push API key!)
+# Ganti API key di main.py sebelum push atau gunakan environment variable
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Misc
+.env
+*.log
