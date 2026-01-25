@@ -296,8 +296,9 @@ User Input Query
 ---
 ---
 
-**Selamat menggunakan :)**
+**Selamat menggunakan!!!**
 
 Last Updated: January 2026
-#   s t k i - u a s - a 1 1 . 2 0 2 3 . 1 5 2 7 9 - a l f i a n - r i f q y - k u r n i a w a n  
+#   s t k i - u a s - a 1 1 . 2 0 2 3 . 1 5 2 7 9 - a l f i a n - r i f q y - k u r n i a w a n 
+ 
  
