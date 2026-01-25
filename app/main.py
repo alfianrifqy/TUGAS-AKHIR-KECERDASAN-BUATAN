@@ -22,7 +22,7 @@ from src.search_engine import LawSearchEngine
 st.set_page_config(page_title="Konsultan Hukum AI", page_icon="⚖️")
 st.title("Teman Hukum AI")
 st.caption(
-    "TUGAS AKHIR MATAKULIAH SYSTEM INFORMATION RETRIVAL  \n"
+    "TUGAS AKHIR MATAKULIAH AI  \n"
     "Alfian Rifqy Kurniawan (A11.2023.15279)"
 )
 
