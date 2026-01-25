@@ -1,12 +1,12 @@
 # Teman Hukum AI - Chatbot Konsultan Hukum
 
-**Tugas Akhir Matakuliah Kecerdasan Buatan**  
+**Tugas Akhir Matakuliah Sistem Temu Kembali Informasi**  
 **Nama:** Alfian Rifqy Kurniawan  
 **NIM:** A11.2023.15279
 
 ---
 
-## 📋 Daftar Isi
+## Daftar Isi
 1. [Pengenalan Aplikasi](#pengenalan-aplikasi)
 2. [Prasyarat Sistem](#prasyarat-sistem)
 3. [Instalasi Awal](#instalasi-awal)
@@ -18,7 +18,7 @@
 
 ---
 
-## 🤖 Pengenalan Aplikasi
+## engenalan Aplikasi
 
 **Teman Hukum AI** adalah chatbot cerdas yang membantu memberikan konsultasi hukum berdasarkan:
 
@@ -27,15 +27,15 @@
 - **Streamlit**: Interface web yang user-friendly
 
 ### Fitur Utama:
-✅ Chat interaktif dengan AI legal consultant  
-✅ Pencarian pasal hukum otomatis dengan TF-IDF  
-✅ Respons streaming (real-time text generation)  
-✅ History chat tersimpan dalam session  
-✅ Format jawaban yang rapi dengan Markdown  
+1. Chat interaktif dengan AI legal consultant  
+2. Pencarian pasal hukum otomatis dengan TF-IDF  
+3. Respons streaming (real-time text generation)  
+4. History chat tersimpan dalam session  
+5. Format jawaban yang rapi dengan Markdown  
 
 ---
 
-## 🖥️ Prasyarat Sistem
+## Prasyarat Sistem
 
 Pastikan Anda memiliki:
 
@@ -46,7 +46,7 @@ Pastikan Anda memiliki:
 
 ---
 
-## 📦 Instalasi Awal
+## Instalasi Awal
 
 ### Langkah 1: Clone/Extract Project
 
@@ -79,7 +79,7 @@ pip install streamlit pandas scikit-learn google-generativeai
 
 ---
 
-## 🔧 Konfigurasi
+## Konfigurasi
 
 ### 1. Setup Google API Key
 
@@ -93,7 +93,7 @@ pip install streamlit pandas scikit-learn google-generativeai
 1. Buka file `app/main.py`
 2. Cari baris:
 ```python
-GOOGLE_API_KEY = "AIzaSyBzeIS3cQtvUsBItdKZk1NAvtfTDi7w0Pg"
+GOOGLE_API_KEY = "AIzaSyBzeIS3cQtvUsBItdKZk1NAvtfTDi7w0Pg" (contoh)
 ```
 3. Ganti dengan API key Anda (jaga kerahasiaan!)
 
@@ -107,7 +107,7 @@ Pastikan file `data/data_hukum.csv` ada dengan kolom:
 
 ---
 
-## 🚀 Menjalankan Aplikasi
+## Menjalankan Aplikasi
 
 ### Terminal Power Shell / CMD
 
@@ -126,7 +126,7 @@ cd sesuaikan dimana project ini berada, contoh D:\Tugas\AI\PROJECT_UAS
 streamlit run app/main.py
 ```
 
-✅ **Jika berhasil**, browser akan membuka otomatis ke:
+**Jika berhasil**, browser akan membuka otomatis ke:
 ```
 http://localhost:8501
 ```
@@ -136,7 +136,7 @@ Ketik pertanyaan hukum Anda di input field dan tekan Enter!
 
 ---
 
-## 💬 Cara Menggunakan
+## Cara Menggunakan
 
 ### Screenshot Flow:
 
@@ -178,7 +178,7 @@ Ketik pertanyaan hukum Anda di input field dan tekan Enter!
 
 ---
 
-## 📁 Struktur Proyek
+## Struktur Proyek
 
 ```
 PROJECT_UAS/
@@ -250,7 +250,7 @@ streamlit run app/main.py --server.port 8502
 
 ---
 
-## 📊 Alur Kerja Aplikasi
+## Alur Kerja Aplikasi
 
 ```
 User Input Query
@@ -276,7 +276,7 @@ User Input Query
 
 ---
 
-## 💡 Tips & Trik
+## Tips & Trik
 
 1. **Pertanyaan yang Jelas**: Semakin spesifik pertanyaan, semakin relevan jawaban
 2. **Jangan Share API Key**: Jangan commit API key ke GitHub
@@ -286,7 +286,7 @@ User Input Query
 
 ---
 
-## 📝 Lisensi & Catatan
+## Lisensi & Catatan
 
 - Proyek ini adalah tugas akhir untuk mata kuliah Kecerdasan Buatan
 - Menggunakan Google Gemini API (ada batasan kuota gratis)
@@ -296,6 +296,8 @@ User Input Query
 ---
 ---
 
-**Selamat menggunakan Teman Hukum AI! 🎉**
+**Selamat menggunakan :)**
 
 Last Updated: January 2026
+#   s t k i - u a s - a 1 1 . 2 0 2 3 . 1 5 2 7 9 - a l f i a n - r i f q y - k u r n i a w a n  
+ 
